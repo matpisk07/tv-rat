@@ -3,7 +3,7 @@
 **TV Rat** est un **robot de recherche automatique** pour **Leboncoin**.
 Au lieu de passer votre temps à rafraîchir la page, ce robot le fait pour vous : il scanne le site en permanence et vous trouve les meilleures affaires (0€ - 50€) dès qu'elles sont publiées.
 
-Ce projet contient **un exemple complet de configuration** utilisé par une association étudiante pour trouver du matériel :
+Ce projet contient **un exemple complet de configuration** utilisé par l'association TV Jussieu (Sorbonne Université) pour trouver du matériel :
 - 💻 Informatique (Ordinateurs, Composants)
 - 🔌 Électronique
 - 📷 Photo & Vidéo
